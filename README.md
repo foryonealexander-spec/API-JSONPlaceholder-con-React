@@ -1,2 +1,1 @@
-# API-JSONPlaceholder-con-React
-API JSONPlaceholder con React
+# Proyecto elaborado por Melvin Peñate
